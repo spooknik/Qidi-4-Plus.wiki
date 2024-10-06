@@ -1,2 +1,4 @@
-# Mainboard Fan Upgrades
+## Mainboard Fan Upgrades
+
+## Improved Hotend Cooling
 
