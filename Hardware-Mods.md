@@ -22,6 +22,8 @@ A place to put your lid when you don't want to use it.
 
 ## [Improved Hotend Cooling](https://www.thingiverse.com/thing:6782612)
 
+Update: The intial Plus 4 units seemed to be affected by this issue, newer units are shipping with a ceramic heatbreak, which greatly helps. The Fan duct is still recommended as it directs air where it should go. 
+
 Intial testing seems to point to the cold side of the hotend not getting enough cooling and causing filament jams and clogs. This is likely caused by two things:
 
 - The heatbreak being made of stainless steel and conducting too much heat upwards into the cold side. New nozzles have their heat break made of ceramic, which will greatly reduce this problem. 
